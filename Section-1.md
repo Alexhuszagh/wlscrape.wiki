@@ -1,5 +1,3 @@
-# Section 1
-
 Wikileaks e-mail | Wikileaks URL to the malicious attachment | VirusTotal analysis
 --- | --- | ---
 [217120](https://wikileaks.org/akp-emails/emailid/217120) | hxxxx://wikileaks[.]org/akp-emails/fileid/217120/45257 | [CD88498D3BCF97AACE1795B3BFAEC7BF](https://www.virustotal.com/en/search/?query=CD88498D3BCF97AACE1795B3BFAEC7BF)
