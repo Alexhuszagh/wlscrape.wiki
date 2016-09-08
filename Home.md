@@ -9,8 +9,3 @@ The second column contains the URL on the Wikileaks site where the malicious att
 The third column contains links leading to a VirusTotal page, showing how the different scanners are reporting the malware. Those are safe to click.
 
 Qudos to Hasherazade for making her tool [VTScan](https://github.com/hasherezade/mal_sort/tree/master/vtscan) for batch querying VirusTotal publicly available.
-
-**Files**
-
-- [Section 1](sections/1.md)
-- [Section 2](sections/2.md)
